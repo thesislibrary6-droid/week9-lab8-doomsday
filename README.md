@@ -2,11 +2,13 @@
 
 Repo: `week9-lab8-doomsday`
 
-**Name:** Muhammad Aiman Asnawi Bin Azman
-**Student ID:** 52215226183
-**Course:** IKB21403 - Vulnerability Analysis
-**University:** Universiti Kuala Lumpur (UniKL)
-**Machine:** Doomsday: 1 (VulnHub, by c0rruptedb1t)
+| | |
+|---|---|
+| **Name** | Muhammad Aiman Asnawi Bin Azman |
+| **Student ID** | 52215226183 |
+| **Course** | IKB21403 - Vulnerability Analysis |
+| **University** | Universiti Kuala Lumpur (UniKL) |
+| **Machine** | Doomsday: 1 (VulnHub, by c0rruptedb1t) |
 
 Full step-by-step writeup with screenshots: [WRITEUP.md](WRITEUP.md)
 
